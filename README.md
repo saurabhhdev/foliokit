@@ -1,25 +1,13 @@
-# FolioKit
+# FolioKit Website
 
-<p align="center">
-  <strong>A developer portfolio, from an empty folder to your own in one command.</strong><br />
-  FolioKit is a lightweight CLI that scaffolds a polished, responsive portfolio you can make your own.
-</p>
+Landing page and documentation site for [`create-foliokit`](https://www.npmjs.com/package/create-foliokit), a CLI that scaffolds a React + TypeScript developer portfolio.
 
-<p align="center">
-  <a href="https://github.com/saurabhhdev/foliokit"><img alt="GitHub repository" src="https://img.shields.io/badge/GitHub-foliokit-181717?logo=github&logoColor=white"></a>
-  <a href="https://www.npmjs.com/package/create-foliokit"><img alt="npm package" src="https://img.shields.io/npm/v/create-foliokit?color=cb3837&logo=npm&logoColor=white"></a>
-  <a href="https://www.npmjs.com/package/create-foliokit"><img alt="npm downloads" src="https://img.shields.io/npm/dm/create-foliokit?color=cb3837&logo=npm&logoColor=white"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-38c98b.svg"></a>
-</p>
+- **Live landing page:** <https://create-foliokit.vercel.app/>
+- **Example portfolio:** <https://saurabhhdev.vercel.app/>
 
-<p align="center">
-  <img src="public/foliokit-preview.svg?v=1b47144" alt="Original FolioKit landing page screenshot" width="100%" />
-</p>
-<p align="center">
-  <a href="https://create-foliokit.vercel.app/">🌐 Visit the landing page</a>
-  &nbsp; • &nbsp;
-  <a href="https://saurabhhdev.vercel.app/">✨ View a live portfolio example</a>
-</p>
+> Note: This repository hosts the landing page (`foliokit-website`) built with React 19, TypeScript, and Vite 8.
+
+![FolioKit landing page preview](public/foliokit-preview.svg?v=1b47144)
 
 ## Get started
 
